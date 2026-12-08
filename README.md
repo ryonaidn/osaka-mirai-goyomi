@@ -3,7 +3,7 @@
 大阪副首都構想を、暮らしの目線でやさしくひらく**非公式**サイトです。
 大阪維新の会・大阪府・大阪市の公式サイトではありません。
 
-公開URL: https://ryonaidn.github.io/osaka-nextfuture/
+公開URL: https://ryonaidn.github.io/osaka-mirai-goyomi/
 
 兄サイト「[大阪副首都構想 応援サイト](https://ryonaidn.github.io/osaka-fukushuto-ouen/)」の妹サイトです。
 兄は「事典」（制度・数字・Q&Aの正本）、妹は「日めくり」（毎日ひらく玄関）という役割分担で運営しています。
